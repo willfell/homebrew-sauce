@@ -1,8 +1,8 @@
 class Sauce < Formula
   desc "Obsidian vault platform — mechanisms + blueprints for personal knowledge management"
   homepage "https://github.com/wacwini/sauce"
-  url "https://github.com/wacwini/sauce/archive/refs/tags/v0.346.0.tar.gz"
-  sha256 "fe6fa0575abd5c24941aafd5ee0e65b45459b9e1bf2427018316fbfdfe07f2cb"
+  url "https://github.com/wacwini/sauce/archive/refs/tags/v0.346.1.tar.gz"
+  sha256 "750f3d3093192074bf1f11111edfa12aeb838e5b705a7cd74194ab87918613a4"
   license "MIT"
 
   depends_on "node"
